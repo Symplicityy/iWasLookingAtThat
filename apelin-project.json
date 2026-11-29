@@ -161,11 +161,11 @@
     "id": "com.symplicity.iwaslookingatthat",
     "name": "iWasLookingAtThat",
     "version": "1.0.0",
-    "description": "Block or confirm status bar scroll-to-top with per-app rules.",
+    "description": "Block scrolling to the top on a status-bar tap.",
     "longDescription": [
-      "Includes an optional Scroll to Top action for RemoteCompanion 4.5.0 and later."
+      "Have you ever accidentally tapped the top of your screen while scrolling on social media or other apps just to have it bring you right back to the beginning or even worse, refresh the feed? iWasLookingAtThat allows you to disable this feature or add a confirmation popup before returning to the top. You may also enable or disable the tweak for specific apps. You can even assign a different trigger using RemoteCompanion."
     ],
-    "icon": "https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png",
+    "icon": "https://github.com/Symplicityy/repo/blob/main/CydiaIcon.png",
     "author": "Symplicity",
     "section": "Tweaks",
     "depends": [
