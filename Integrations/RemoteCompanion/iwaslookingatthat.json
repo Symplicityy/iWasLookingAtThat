@@ -1,0 +1,15 @@
+{
+  "api": 1,
+  "id": "iwaslookingatthat",
+  "name": "iWasLookingAtThat",
+  "icon": "arrow.up.to.line",
+  "actions": [
+    {
+      "command": "scroll-to-top",
+      "name": "Scroll to Top",
+      "run": [
+        { "notify": "com.symplicity.iwaslookingatthat/scroll-to-top" }
+      ]
+    }
+  ]
+}

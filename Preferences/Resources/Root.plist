@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>title</key><string>iWasLookingAtThat</string>
+    <key>items</key>
+    <array>
+        <dict>
+            <key>cell</key><string>PSGroupCell</string>
+            <key>footerText</key><string>Ask before scrolling instead of blocking the gesture.</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>Enabled</string>
+            <key>key</key><string>enabled</string>
+            <key>defaults</key><string>com.symplicity.iwaslookingatthat</string>
+            <key>default</key><true/>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>Confirm Scroll to Top</string>
+            <key>key</key><string>confirmScrollToTop</string>
+            <key>defaults</key><string>com.symplicity.iwaslookingatthat</string>
+            <key>default</key><false/>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSGroupCell</string>
+            <key>label</key><string>App Rules</string>
+            <key>footerText</key><string>Whitelist applies the tweak only to selected apps. Blacklist excludes selected apps.</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSegmentCell</string>
+            <key>key</key><string>mode</string>
+            <key>defaults</key><string>com.symplicity.iwaslookingatthat</string>
+            <key>default</key><string>all</string>
+            <key>validTitles</key><array><string>All Apps</string><string>Whitelist</string><string>Blacklist</string></array>
+            <key>validValues</key><array><string>all</string><string>whitelist</string><string>blacklist</string></array>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSLinkCell</string>
+            <key>label</key><string>Whitelist Apps</string>
+            <key>detail</key><string>IWLATWhitelistController</string>
+            <key>isController</key><true/>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSLinkCell</string>
+            <key>label</key><string>Blacklist Apps</string>
+            <key>detail</key><string>IWLATBlacklistController</string>
+            <key>isController</key><true/>
+        </dict>
+    </array>
+</dict>
+</plist>
