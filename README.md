@@ -1,0 +1,4 @@
+# iWasLookingAtThat
+Disclaimer: This is a "vibe coded" tweak. I am personally not a fan of using AI to program for you but my knowledge on tweak development is limited (I mainly program in Java) and I don't have time to learn while I'm in college. I am STRONGLY against charging money for AI-generated tweaks/projects which is why this tweak will always be free and open source. Feel free to do what you want with the source code since it’s technically not mine anyways.
+
+Have you ever accidentally tapped the top of your screen while scrolling on social media or other apps just to have it bring you right back to the beginning or even worse, refresh the feed? iWasLookingAtThat allows you to disable this feature or add a confirmation popup before returning to the top. You may also enable or disable the tweak for specific apps. You can even assign a different trigger using [RemoteCompanion](https://github.com/saihgupr/remotecompanion).
